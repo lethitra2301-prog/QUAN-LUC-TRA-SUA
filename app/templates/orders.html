@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="vi">
 <head>
@@ -33,16 +34,20 @@
         {% for order in orders %}
             <tr>
                 <td>{{ order.id }}</td>
-                <td>{{ order.customer_name }}</td>
-                <td>{{ order.created_at }}</td>
+                <td>{{ order.customer.name }}</td>
+                <td>{{ order.created_at.strftime('%d/%m/%Y %H:%M') }}</td>
                 <td>{{ "{:,.0f}".format(order.total_price) }} đ</td>
                 <td>{{ order.status }}</td>
                 <td>
+                    <a href="/orders/{{ order.id }}">Chi tiết</a>
                     <a href="/orders/edit/{{ order.id }}">Sửa</a>
-                    <a href="/orders/delete/{{ order.id }}"
-                       onclick="return confirm('Bạn có chắc muốn xóa đơn hàng?')">
-                       Xóa
-                    </a>
+
+                    <form method="POST"
+                          action="/orders/delete/{{ order.id }}"
+                          style="display:inline;"
+                          onsubmit="return confirm('Bạn có chắc muốn xóa đơn hàng?')">
+                        <button type="submit">Xóa</button>
+                    </form>
                 </td>
             </tr>
         {% else %}
@@ -57,4 +62,3 @@
 
 </body>
 </html>
-
