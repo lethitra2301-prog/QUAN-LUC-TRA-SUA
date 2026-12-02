@@ -1,1 +1,60 @@
 
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý đơn hàng</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <h1>QUẢN LÝ ĐƠN HÀNG</h1>
+    <p>Quán Lục Trà Sữa</p>
+
+    <a href="/orders/add">+ Tạo đơn hàng mới</a>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Mã đơn</th>
+                <th>Khách hàng</th>
+                <th>Ngày đặt</th>
+                <th>Tổng tiền</th>
+                <th>Trạng thái</th>
+                <th>Thao tác</th>
+            </tr>
+        </thead>
+
+        <tbody>
+        {% for order in orders %}
+            <tr>
+                <td>{{ order.id }}</td>
+                <td>{{ order.customer_name }}</td>
+                <td>{{ order.created_at }}</td>
+                <td>{{ "{:,.0f}".format(order.total_price) }} đ</td>
+                <td>{{ order.status }}</td>
+                <td>
+                    <a href="/orders/edit/{{ order.id }}">Sửa</a>
+                    <a href="/orders/delete/{{ order.id }}"
+                       onclick="return confirm('Bạn có chắc muốn xóa đơn hàng?')">
+                       Xóa
+                    </a>
+                </td>
+            </tr>
+        {% else %}
+            <tr>
+                <td colspan="6">Chưa có đơn hàng nào.</td>
+            </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+
+</div>
+
+</body>
+</html>
+
