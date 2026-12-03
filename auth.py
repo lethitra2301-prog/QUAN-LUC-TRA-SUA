@@ -1,5 +1,4 @@
-
-from flask import Blueprint, render_template, request, redirect, session, flash
+﻿from flask import Blueprint, render_template, request, redirect, session, flash
 from models import User
 
 auth_bp = Blueprint("auth", __name__)

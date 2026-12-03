@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block title %}Thông tin khách hàng{% endblock %}{% block content %}
+<h1>{{ "Sửa" if item.id else "Thêm" }} khách hàng</h1><form method="post" class="panel form-grid">
+<label>Họ tên<input name="name" value="{{ item.name or '' }}" required></label><label>Số điện thoại<input name="phone" value="{{ item.phone or '' }}"></label><label>Email<input type="email" name="email" value="{{ item.email or '' }}"></label><label>Địa chỉ<input name="address" value="{{ item.address or '' }}"></label><div><button class="btn">Lưu</button> <a href="{{ url_for('customers.index') }}">Quay lại</a></div></form>{% endblock %}
