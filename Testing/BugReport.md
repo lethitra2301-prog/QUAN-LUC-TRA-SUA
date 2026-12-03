@@ -1,35 +1,49 @@
 
 # BUG REPORT - QUAN LUC TRA SUA
 
-## 1. Thong tin loi
+## 1. Thông tin lỗi
 
-| Truong | Noi dung |
+| Trường | Nội dung |
 |---|---|
-| Ma loi | BUG001 |
-| Ten loi | Loi dang nhap |
-| Chuc nang | Dang nhap |
-| Muc do | Cao |
-| Nguoi phat hien | Thanh vien 6 |
-| Trang thai | Cho xu ly |
+| Mã lỗi | BUG001 |
+| Tên lỗi | Lỗi đăng nhập |
+| Chức năng | Đăng nhập |
+| Mức độ nghiêm trọng | Cao |
+| Người phát hiện | Thành viên 6 |
+| Ngày phát hiện | Cập nhật khi kiểm thử |
+| Trạng thái | Chờ xác nhận |
 
-## 2. Cac buoc tai hien loi
+## 2. Các bước tái hiện lỗi
 
-1. Mo phan mem.
-2. Nhap tai khoan.
-3. Nhap mat khau.
-4. Nhan dang nhap.
-5. Ghi nhan ket qua.
+1. Mở phần mềm Quản lý Lục Trà Sữa.
+2. Truy cập giao diện đăng nhập.
+3. Nhập tài khoản và mật khẩu.
+4. Nhấn nút Đăng nhập.
+5. Quan sát kết quả hiển thị.
 
-## 3. Ket qua mong doi
+## 3. Kết quả mong đợi
 
-He thong dang nhap hoac thong bao loi
-phu hop voi thong tin tai khoan.
+- Nếu tài khoản và mật khẩu chính xác, hệ thống cho phép đăng nhập thành công.
+- Nếu thông tin đăng nhập không chính xác, hệ thống hiển thị thông báo lỗi phù hợp.
+- Không cho phép truy cập khi thông tin đăng nhập không hợp lệ.
 
-## 4. Ket qua thuc te
+## 4. Kết quả thực tế
 
-Cap nhat sau khi kiem thu.
+Cập nhật sau khi chạy kiểm thử: ....................................
 
-## 5. Huong xu ly
+## 5. Môi trường kiểm thử
 
-Thong bao cho thanh vien phu trach
-chuc nang dang nhap de kiem tra.
+- Hệ điều hành: Windows.
+- Ứng dụng: Quản lý Lục Trà Sữa.
+- Phiên bản: Cập nhật theo phiên bản kiểm thử.
+
+## 6. Hướng xử lý đề xuất
+
+Thông báo cho thành viên phụ trách chức năng đăng nhập để kiểm tra:
+- Kiểm tra thông tin tài khoản và mật khẩu.
+- Kiểm tra xử lý đăng nhập.
+- Kiểm tra thông báo khi đăng nhập thất bại.
+
+## 7. Ghi chú
+
+Chỉ xác nhận lỗi BUG001 khi đã thực hiện kiểm thử và ghi nhận được lỗi thực tế. Nếu chưa kiểm thử, giữ trạng thái chờ xác nhận.
