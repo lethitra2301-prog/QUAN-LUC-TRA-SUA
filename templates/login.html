@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Đăng nhập | Quán Lục Trà Sữa{% endblock %}
+{% block content %}
+<section class="login-card">
+  <div class="cup">🍵</div>
+  <p class="eyebrow">WELCOME BACK</p>
+  <h1>Quán Lục Trà Sữa</h1>
+  <p class="muted">Đăng nhập để quản lý cửa hàng</p>
+  <form method="post">
+    <label>Tên đăng nhập</label><input name="username" required autofocus>
+    <label>Mật khẩu</label><input type="password" name="password" required>
+    <button class="btn full">Đăng nhập</button>
+  </form>
+  <small>Tài khoản lần đầu: admin / Admin@123</small>
+</section>
+{% endblock %}
