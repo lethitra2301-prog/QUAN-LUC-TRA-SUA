@@ -40,7 +40,71 @@
 
 ## 5. Kiem thu kho va thong ke
 
-| Ma | Chuc nang | Ket qua mong doi |
+| Ma | Chuc nang | Ket qua mong doi |# TEST CASE - QUAN LUC TRA SUA
+
+## 1. Mục đích
+
+Kiểm tra các chức năng của phần mềm quản lý quán Lục Trà Sữa.
+
+## 2. Kiểm thử đăng nhập
+
+| Mã | Dữ liệu đầu vào | Kết quả mong đợi |
+|---|---|---|
+| TC01 | Tài khoản và mật khẩu đúng | Đăng nhập thành công |
+| TC02 | Tài khoản sai | Báo lỗi |
+| TC03 | Mật khẩu sai | Báo lỗi |
+| TC04 | Bỏ trống tài khoản | Yêu cầu nhập tài khoản |
+| TC05 | Bỏ trống mật khẩu | Yêu cầu nhập mật khẩu |
+
+## 3. Kiểm thử sản phẩm
+
+| Mã | Chức năng | Kết quả mong đợi |
+|---|---|---|
+| TC06 | Thêm sản phẩm | Thêm thành công |
+| TC07 | Sửa sản phẩm | Cập nhật đúng |
+| TC08 | Xóa sản phẩm | Xóa thành công |
+| TC09 | Tìm kiếm sản phẩm | Hiển thị đúng kết quả |
+
+## 4. Kiểm thử khách hàng
+
+| Mã | Chức năng | Kết quả mong đợi |
+|---|---|---|
+| TC10 | Thêm khách hàng | Lưu thành công |
+| TC11 | Sửa khách hàng | Cập nhật thành công |
+| TC12 | Tìm khách hàng | Hiển thị đúng |
+
+## 5. Kiểm thử bán hàng và hóa đơn
+
+| Mã | Chức năng | Kết quả mong đợi |
+|---|---|---|
+| TC13 | Tạo hóa đơn | Tạo thành công |
+| TC14 | Thêm nhiều sản phẩm | Hiển thị đầy đủ |
+| TC15 | Tính tổng tiền | Tính chính xác |
+| TC16 | Số lượng vượt tồn kho | Thông báo lỗi hoặc từ chối |
+| TC17 | Lưu hóa đơn | Lưu thành công |
+
+## 6. Kiểm thử kho
+
+| Mã | Chức năng | Kết quả mong đợi |
+|---|---|---|
+| TC18 | Nhập kho | Cập nhật tồn kho |
+| TC19 | Xem tồn kho | Hiển thị đúng |
+
+## 7. Kiểm thử thống kê
+
+| Mã | Chức năng | Kết quả mong đợi |
+|---|---|---|
+| TC20 | Doanh thu ngày | Hiển thị đúng |
+| TC21 | Doanh thu tháng | Hiển thị đúng |
+
+## 8. Kết quả kiểm thử
+
+Cập nhật sau khi chạy phần mềm:
+
+- Kết quả thực tế.
+- Trạng thái: Đạt / Không đạt / Chưa thực hiện.
+- Lỗi phát hiện.
+- Người kiểm thử.
 |---|---|---|
 | TC18 | Nhap kho | Cap nhat ton kho |
 | TC19 | Xem ton kho | Hien thi dung |

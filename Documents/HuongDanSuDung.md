@@ -1,84 +1,64 @@
 
-# HUONG DAN SU DUNG PHAN MEM
-# QUAN LUC TRA SUA
+# HƯỚNG DẪN SỬ DỤNG PHẦN MỀM
+# QUẢN LÝ LỤC TRÀ SỮA
 
-## 1. Gioi thieu
+## 1. Giới thiệu
 
-Phan mem Quan Luc Tra Sua duoc xay dung
-de ho tro quan ly hoat dong kinh doanh
-cua cua hang tra sua.
+Phần mềm Quản lý Lục Trà Sữa được xây dựng nhằm hỗ trợ quản lý các hoạt động kinh doanh của cửa hàng trà sữa, giúp việc quản lý thông tin và theo dõi hoạt động kinh doanh thuận tiện hơn.
 
-Cong nghe su dung:
-- Ngon ngu lap trinh: C#
-- Giao dien: Windows Forms
-- Co so du lieu: SQL Server
-- Moi truong phat trien: Visual Studio
+**Công nghệ sử dụng:**
+- Ngôn ngữ lập trình: C#
+- Giao diện: Windows Forms
+- Cơ sở dữ liệu: SQL Server
+- Môi trường phát triển: Visual Studio
 
-## 2. Dang nhap
+## 2. Đăng nhập
 
-- Mo phan mem Quan Luc Tra Sua.
-- Nhap ten dang nhap.
-- Nhap mat khau.
-- Nhan nut Dang nhap.
-- Neu thong tin hop le, he thong hien thi
-  giao dien chinh.
+- Mở phần mềm Quản lý Lục Trà Sữa.
+- Nhập tên đăng nhập.
+- Nhập mật khẩu.
+- Nhấn nút Đăng nhập.
+- Nếu thông tin hợp lệ, hệ thống hiển thị giao diện chính.
+- Nếu thông tin không chính xác, kiểm tra lại tài khoản và mật khẩu.
 
-## 3. Quan ly san pham
+## 3. Quản lý sản phẩm
 
-- Chon chuc nang San pham.
-- Xem danh sach san pham.
-- Nhan Them de them san pham.
-- Chon san pham va nhan Sua de cap nhat.
-- Chon san pham va nhan Xoa de xoa.
-- Su dung o tim kiem de tim san pham.
+- Chọn chức năng Sản phẩm.
+- Xem danh sách sản phẩm.
+- Nhấn Thêm để thêm sản phẩm mới.
+- Chọn sản phẩm và nhấn Sửa để cập nhật thông tin.
+- Chọn sản phẩm và nhấn Xóa để xóa sản phẩm khi cần thiết.
+- Sử dụng ô tìm kiếm để tìm sản phẩm.
+- Kiểm tra thông tin trước khi lưu.
 
-## 4. Quan ly khach hang
+## 4. Quản lý khách hàng
 
-- Chon chuc nang Khach hang.
-- Nhap thong tin khach hang.
-- Them khach hang moi.
-- Sua hoac xoa thong tin khi can.
-- Tim kiem khach hang.
+- Chọn chức năng Khách hàng.
+- Xem danh sách khách hàng.
+- Nhập thông tin khách hàng mới.
+- Nhấn Thêm để lưu thông tin.
+- Chọn khách hàng để sửa hoặc xóa khi cần.
+- Sử dụng chức năng tìm kiếm để tra cứu khách hàng.
 
-## 5. Quan ly nhan vien
+## 5. Quản lý nhân viên
 
-- Chon chuc nang Nhan vien.
-- Xem danh sach nhan vien.
-- Them nhan vien moi.
-- Cap nhat thong tin nhan vien.
-- Tim kiem nhan vien.
+- Chọn chức năng Nhân viên.
+- Xem danh sách nhân viên.
+- Thêm nhân viên mới.
+- Cập nhật thông tin nhân viên.
+- Tìm kiếm nhân viên theo thông tin phù hợp.
 
-## 6. Ban hang
+## 6. Bán hàng
 
-- Mo chuc nang Ban hang.
-- Chon san pham khach hang mua.
-- Nhap so luong.
-- Kiem tra tong tien.
-- Xac nhan thanh toan.
+- Mở chức năng Bán hàng.
+- Chọn sản phẩm khách hàng muốn mua.
+- Nhập số lượng sản phẩm.
+- Kiểm tra đơn giá và tổng tiền.
+- Xác nhận thông tin đơn hàng.
+- Thực hiện thanh toán và hoàn tất giao dịch.
 
-## 7. Quan ly hoa don
+## 7. Quản lý hóa đơn
 
-- Mo chuc nang Hoa don.
-- Xem danh sach hoa don.
-- Tim kiem hoa don.
-- Xem chi tiet hoa don.
-- Kiem tra ngay lap va tong tien.
-
-## 8. Quan ly kho
-
-- Mo chuc nang Kho.
-- Kiem tra so luong ton kho.
-- Thuc hien cac thao tac nhap kho
-  theo quyen duoc cap.
-
-## 9. Thong ke doanh thu
-
-- Mo chuc nang Thong ke.
-- Chon khoang thoi gian.
-- Xem doanh thu.
-- Xem so luong hoa don.
-
-## 10. Ket thuc chuong trinh
-
-Dang xuat tai khoan hoac dong ung dung
-sau khi hoan thanh cong viec.
+- Mở chức năng Hóa đơn.
+- Xem danh sách hóa đơn.
+- Tìm kiếm hóa đơn.
