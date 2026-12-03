@@ -206,7 +206,16 @@ def orders():
         flash(f"Đã tạo hóa đơn #{order.id} – {money(total)}.", "success")
         return redirect(url_for("orders"))
     return render_template("orders.html", products=Product.query.filter_by(active=True).order_by(Product.name).all(), orders=Order.query.order_by(Order.id.desc()).limit(50).all())
+@app.route("/orders/<int:order_id>")
+@login_required
+def order_detail(order_id):
+    order = db.session.get(Order, order_id)
 
+    if not order:
+        flash("Không tìm thấy đơn hàng.", "error")
+        return redirect(url_for("orders"))
+
+    return render_template("order_detail.html", order=order)
 @app.route("/reports")
 @login_required
 @admin_required

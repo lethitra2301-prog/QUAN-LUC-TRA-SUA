@@ -1,0 +1,50 @@
+
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>Chi tiết đơn hàng #{{ order.id }}</h1>
+
+<div class="panel">
+    <h2>Thông tin đơn hàng</h2>
+
+    <p><strong>Mã đơn hàng:</strong> #{{ order.id }}</p>
+    <p><strong>Khách hàng:</strong>
+        {{ order.customer.name if order.customer else 'Khách lẻ' }}
+    </p>
+    <p><strong>Nhân viên:</strong>
+        {{ order.employee.name if order.employee else 'Chưa xác định' }}
+    </p>
+    <p><strong>Thời gian:</strong>
+        {{ order.created_at.strftime('%d/%m/%Y %H:%M') }}
+    </p>
+    <p><strong>Trạng thái:</strong> {{ order.status }}</p>
+</div>
+
+<div class="panel">
+    <h2>Danh sách sản phẩm</h2>
+
+    <div class="table-wrap">
+        <table>
+            <tr>
+                <th>Sản phẩm</th>
+                <th>Đơn giá</th>
+                <th>Số lượng</th>
+                <th>Thành tiền</th>
+            </tr>
+
+            {% for item in order.items %}
+            <tr>
+                <td>{{ item.product.name }}</td>
+                <td>{{ item.unit_price|money }}</td>
+                <td>{{ item.quantity }}</td>
+                <td>{{ (item.unit_price * item.quantity)|money }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+
+    <h3>Tổng tiền: {{ order.total|money }}</h3>
+</div>
+
+<a href="{{ url_for('orders') }}" class="primary">Quay lại danh sách đơn hàng</a>
+{% endblock %}
