@@ -41,3 +41,6 @@ Các trường hợp kiểm thử đã được xây dựng nhằm kiểm tra nh
 - Tạo báo cáo lỗi nếu phát hiện lỗi.
 - Kiểm thử lại sau khi lỗi được sửa.
 - Cập nhật bảng tổng hợp theo kết quả thực tế.
+ ## 6. Quản lý phiên bản
+
+Tài liệu kiểm thử được lưu trữ và quản lý trên GitHub. Các nội dung cập nhật được thực hiện thông qua nhánh riêng và Pull Request.
