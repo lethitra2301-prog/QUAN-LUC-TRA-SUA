@@ -1,3 +1,0 @@
-{% extends "base.html" %}{% block title %}Thông tin nhân viên{% endblock %}{% block content %}
-<h1>{{ "Sửa" if item.id else "Thêm" }} nhân viên</h1><form method="post" class="panel form-grid">
-<label>Họ tên<input name="name" value="{{ item.name or '' }}" required></label><label>Số điện thoại<input name="phone" value="{{ item.phone or '' }}"></label><label>Chức vụ<input name="position" value="{{ item.position or 'Nhân viên' }}"></label><label>Lương (VNĐ)<input type="number" min="0" name="salary" value="{{ item.salary or 0 }}"></label><div><button class="btn">Lưu</button> <a href="{{ url_for('employees.index') }}">Quay lại</a></div></form>{% endblock %}

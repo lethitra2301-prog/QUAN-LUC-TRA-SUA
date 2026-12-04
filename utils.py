@@ -1,4 +1,5 @@
-﻿from functools import wraps
+
+from functools import wraps
 from flask import session, redirect, flash
 
 
@@ -8,9 +9,7 @@ def login_required(view):
         if not session.get("user_id"):
             flash("Vui lòng đăng nhập để tiếp tục!", "error")
             return redirect("/login")
-
         return view(*args, **kwargs)
-
     return wrapped
 
 
@@ -26,5 +25,4 @@ def admin_required(view):
             return redirect("/")
 
         return view(*args, **kwargs)
-
     return wrapped

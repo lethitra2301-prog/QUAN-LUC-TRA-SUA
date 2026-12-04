@@ -1,8 +1,0 @@
-{% extends "base.html" %}{% block title %}Tạo đơn hàng{% endblock %}{% block content %}
-<h1>Tạo đơn hàng mới</h1><form method="post" class="panel form-grid">
-<label>Khách hàng<select name="customer_id"><option value="">Khách lẻ</option>{% for c in customers %}<option value="{{ c.id }}">{{ c.name }} - {{ c.phone or '' }}</option>{% endfor %}</select></label>
-<label>Nhân viên<select name="employee_id"><option value="">Chưa chọn</option>{% for e in employees %}<option value="{{ e.id }}">{{ e.name }}</option>{% endfor %}</select></label>
-<div class="full-width"><h3>Sản phẩm</h3>{% for p in products %}<div class="product-line"><label><input type="checkbox" name="product_id" value="{{ p.id }}"> {{ p.name }} – {{ "{:,.0f}".format(p.price) }} đ</label><input type="number" name="quantity_{{ p.id }}" min="1" value="1" aria-label="Số lượng {{ p.name }}"></div>{% else %}<p>Chưa có sản phẩm đang bán.</p>{% endfor %}</div>
-<div><button class="btn">Lưu đơn hàng</button> <a href="{{ url_for('orders.index') }}">Quay lại</a></div>
-<p class="muted full-width">Lưu ý: số lượng tương ứng theo thứ tự các sản phẩm được chọn; chỉ tích chọn sản phẩm cần bán.</p>
-</form>{% endblock %}
